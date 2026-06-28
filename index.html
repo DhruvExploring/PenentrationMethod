@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TERMINAL://EXPLOIT_RUNNING</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for futuristic monospace text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Overlay for CRT screen effects (scanlines, screen flicker, vignette) -->
+    <div class="crt-overlay"></div>
+    <div class="vignette"></div>
+    <div class="scanlines"></div>
+
+    <!-- Main Container -->
+    <div class="terminal-container">
+        <!-- Header Bar -->
+        <header class="terminal-header">
+            <div class="status-indicator">
+                <span class="pulse-dot red"></span>
+                <span class="status-text">TARGET: LOCAL_HOST // STATUS: COMPROMISED</span>
+            </div>
+            <div class="header-title">REMOTE EXPLOIT KERNEL v9.42</div>
+            <div class="header-controls">
+                <span class="window-btn"></span>
+                <span class="window-btn"></span>
+                <span class="window-btn"></span>
+            </div>
+        </header>
+
+        <!-- Main Output Console -->
+        <div class="console-body" id="consoleBody">
+            <!-- Stage 1: Initiating/Booting Sequence -->
+            <div id="bootSequence" class="stage active"></div>
+
+            <!-- Stage 2: Rapid Data Stream -->
+            <div id="dataStream" class="stage"></div>
+
+            <!-- Stage 4: Control Access progress -->
+            <div id="controlAccess" class="stage">
+                <div class="access-panel">
+                    <h3>SYSTEM PENETRATION COMPLETE</h3>
+                    <p>EXTRACTING SYSTEM FILES AND SECURITY CREDENTIALS...</p>
+                    <div class="progress-container">
+                        <div class="progress-bar-label">ROOT EXFILTRATION PROGRESS: <span id="percentCount">0%</span>
+                        </div>
+                        <div class="progress-bar-track">
+                            <div class="progress-bar-fill" id="progressFill"></div>
+                        </div>
+                    </div>
+                    <div class="file-extracting-list" id="fileList"></div>
+                </div>
+            </div>
+
+            <!-- Stage 5: Shutdown Countdown -->
+            <div id="shutdownStage" class="stage">
+                <div class="shutdown-panel">
+                    <div class="warning-glitch" data-text="CRITICAL WARNING">CRITICAL SYSTEM FAILURE DETECTED</div>
+                    <p>CORRUPTED FILESYSTEM DETECTED. FORCING PROTOCOL TERMINATION IN:</p>
+                    <div class="countdown-timer" id="countdownTimer">5</div>
+                    <div class="shutdown-subtext">DESTROYING ENCRYPTION KEYS AND INJECTING SELF-DESTRUCT SHELL...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sticky Footer bar -->
+        <footer class="terminal-footer">
+            <span class="footer-item">SYS_OP: ROOT</span>
+            <span class="footer-item" id="footerIP">IP: 192.168.1.107</span>
+            <span class="footer-item" id="footerClock">00:00:00</span>
+        </footer>
+    </div>
+
+    <!-- Stage 3: Authorization Grant Modal (Overlayed over terminal) -->
+    <div id="authOverlay" class="overlay-modal">
+        <div class="auth-modal">
+            <div class="modal-header">
+                <span class="warning-icon">⚠</span>
+                <span>SECURITY CHALLENGE DETECTED</span>
+            </div>
+            <div class="modal-body">
+                <p>OVERRIDING SECURE SHELL FIREWALL ENGINE v1.99...</p>
+                <div class="decrypt-ring-container">
+                    <div class="decrypt-spinner"></div>
+                    <div class="decrypt-char" id="decryptChar">#</div>
+                </div>
+                <div class="code-attempt" id="codeAttempt">COMPILING PAYLOAD...</div>
+            </div>
+            <div class="modal-footer">
+                <span class="grant-status" id="grantStatus">ATTEMPTING BYPASS...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactions Prompt (Audio activation consent due to Chrome's strict autoplay policy) -->
+    <div id="clickPrompt" class="click-prompt active">
+        <div class="prompt-card">
+            <h2>hello Manas Pant,YOUR DATA HAS BEEN COMPROMISED, For ethical privacy reason I need your comformation
+                that you are indeed Manas Pant.Please establish your credentials.</h2>
+            <button class="btn-init" id="btnInit" style="margin-top: 25px;">yes i am manas pant</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
